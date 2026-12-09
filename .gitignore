@@ -1,0 +1,12 @@
+# Xcode local build state. Keep both project definitions and shared schemes.
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+com.apple.DeveloperTools/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local RAW/photo fixtures used only for manual validation.
+test photos/

@@ -1,0 +1,24 @@
+Seal fonts embedded by FilmSim
+==============================
+
+崇羲篆體 / Chong Xi Small Seal
+- Authors: 王心怡、莊德明、謝清俊 (中央研究院小學堂 / Academia Sinica)
+- Version used: v1.00, installed locally as /Library/Fonts/ChongXiSmallSeal.otf
+- License: Creative Commons Attribution-NoDerivatives 3.0 Taiwan (CC BY-ND 3.0 TW)
+  https://creativecommons.org/licenses/by-nd/3.0/tw/
+- The font file is embedded unmodified solely to render the 08 seal text. The
+  app does not modify, rename or subset the font; attribution appears here and
+  in the in-app seal panel docs.
+
+全字庫《說文解字》 EBAS
+- Publisher: 數位發展部全字庫 (Taiwan Ministry of Digital Affairs, CNS11643)
+- Version used: local /Library/Fonts/EBAS-Shuowen.ttf
+- License: 政府資料開放授權條款第 1 版 (Open Government Data License v1.0),
+  also distributed under SIL OFL 1.1 per the font project.
+  https://data.gov.tw/license
+- The font file is embedded unmodified as an optional seal face.
+
+Embedded fallback faces already shipped elsewhere in the app:
+- 霞鷺文楷 LXGW WenKai (SIL OFL 1.1)
+- 思源宋体 / Noto Serif SC (SIL OFL 1.1)
+Their notices are included in Fonts-OFL-1.1.txt.

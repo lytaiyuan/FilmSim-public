@@ -1,0 +1,2155 @@
+// !$*UTF8*$!
+{
+	"archiveVersion" = 1;
+	"classes" = {
+	};
+	"objectVersion" = 56;
+	"objects" = {
+		"00C45FD35CB0F9C5F764F070" = {
+			"isa" = "PBXGroup";
+			"name" = "Products";
+			"children" = (B6CDB6E5D160E013280D3C68);
+			"sourceTree" = "<group>";
+		};
+		"010E1BD344BB9D5C5AE2515E" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 69D09EA1A3B2338489854700;
+		};
+		"01B98BA5AB6F591469CB7CD2" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileExposure.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"024F93CC62192AB0CB9AC484" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 4100163771598AD7308816B2;
+		};
+		"025F8EE46F69A9BF4CBFD7DA" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 1BF784004FACC88631DD0FC0;
+		};
+		"03F30AFB4476F0065AD16061" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 9E43D43BB4EB8A8014EC85DF;
+		};
+		"056ED41FF70F5964470F2D5F" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/pipeline/contrast_mask.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"0583A9F1976329391DB23503" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.xml";
+			"path" = "FilmSim/PrivacyInfo.xcprivacy";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"05ADF5354375BEAAF60A6216" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = B2E6F251062E819D297CF215;
+		};
+		"063254EFC0AAA9D8CC9CD8C1" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/pipeline/engine.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07AF5F5DE7C0180C359100AB" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/Duo/DuoLayoutPresets.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07FA5AC244207C12367F7F1D" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 751352D72B769E4ADC98DC89;
+		};
+		"081A9DD99E2F0664D670D04E" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileSupport.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"08F414BBFD058566536D7CD4" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileCameraCaptureFraming.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"092043E8D67D2BFFB086F87F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 8BE1A38BC5FD4BCA5CA61D49;
+		};
+		"09D9B727C4A3EBC7DB7A3A64" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 3A26C08F5E04411CB58DB4B3;
+		};
+		"0B5AE66A61874B2668A4ED4C" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 4679B1B8479DBB4E59EA933C;
+		};
+		"0BBEC23529BA6AFB2FBE306E" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Camera/MobileCameraTypes.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"0BC39B62A9D1287E2398B4D4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 9D1CB9BA643D255F28A9C141;
+		};
+		"102CBD12BBCDD692B359C902" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Storage/MobileSignatureStore.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"116780889F47CAE1F65D222E" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileFrameCataloguePreview.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"11A3BF36F98928E54C91E1CE" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 81E9063E83403AAD56A6C7E7;
+		};
+		"11B84EAD64B995394AB20730" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileSession.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"12058902EB69ED9943A98A48" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "CoreMotion.framework";
+			"path" = "System/Library/Frameworks/CoreMotion.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"12A4B3D6AC4FAB9D19A11202" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "SwiftUI.framework";
+			"path" = "System/Library/Frameworks/SwiftUI.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"12A537F63D4766268917F463" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/core/json.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"1386786C91CCEF9A9FD418A3" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 7095412E247D3A9D87379AE6;
+		};
+		"138E0AEE4DEF76EE4CF7F508" = {
+			"isa" = "PBXShellScriptBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ();
+			"inputPaths" = ();
+			"outputPaths" = ("$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/SpektraResources/engine/spektrafilm.metallib", "$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/SpektraResources/StockCatalog.json");
+			"runOnlyForDeploymentPostprocessing" = 0;
+			"alwaysOutOfDate" = 1;
+			"name" = "Prepare engine resources (safe Metal)";
+			"shellPath" = "/bin/bash";
+			"shellScript" = "\"${SRCROOT}/Tools/prepare-resources.sh\"\n";
+			"showEnvVarsInLog" = 0;
+		};
+		"139BBB663644C6BD0A5730FA" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Storage/MobileLibraryDeletion.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"13ED25D8DA22ABA749A48F79" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 83117A9563C6344576AB6E95;
+		};
+		"15206C317B46AD4E78E5C0E0" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 4B0644E67DFF234DD87CF5F6;
+		};
+		"1526E39B5110CB39F7E136BE" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/pipeline/overscan.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"15BD5750D4C4DE6A451A0320" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 50144105F9A47DE64243286D;
+		};
+		"162B4193759F69408CEE8D09" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 4D07B0839F6468C51E41F0CC;
+		};
+		"164D49E894FAA3654E4858C0" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 46E57D611DFB90A8BA820C4A;
+		};
+		"1666347E526040AF687FBD11" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = D70A49E0FD63DC5823E04903;
+		};
+		"16A8898B1CAF91CF6662B50F" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/pipeline/disk_plane.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"1727F2217CD1D1F2682FBC92" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/EditorToolPanels.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"175D26644A01BBA0796FEB9D" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = F83D0ECE5E6657D87A186A77;
+		};
+		"17E48B143DB159289E63AD1B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileFrameText.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"18BFC07941D3D210A28BA269" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 69CEA778F142E8ECF2C36833;
+		};
+		"1950BBA5E5ECF3C18D95E0AA" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileCameraOrientation.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"1AA9572CD756241C900891F8" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 11B84EAD64B995394AB20730;
+		};
+		"1ABF6A335D4762E0AB3611EF" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 33644D16C3576424C3F1A127;
+		};
+		"1B545C29A4DD5B3871662068" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = BD2F9F03255393DBCEBEAA5C;
+		};
+		"1BF784004FACC88631DD0FC0" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Diagnostics/MobileVirtualAddressProbe.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"1CDF2F71A52B082132B04DFF" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (A2610EC1DFC53EA8AE395D08, 18BFC07941D3D210A28BA269, FA5B089155B6975C1D27B0D3, D3F58E22970BDB6D2FF3B221, A4B37B3475F6CBB42219A19C, 27F0CF2EAFFFC70DF11DB388, 54127CB314AB8274ED478F30, 024F93CC62192AB0CB9AC484, F1DABE0797BEAD1912DE119E, 1B545C29A4DD5B3871662068, 092043E8D67D2BFFB086F87F, 97AA43F680D22543FE1FB504, 2464327E7EC6923F543B277E, 9A0AF1F1F653B5317C6EC219, 4ADD8AC989C1278B6415BDE4, 4E06245AF45E1B6D50145720, B4748803DA5757E4F8416B41, A2DF2E89D078FEEA5B5F6B81, 5CC255E6BA7532E6D15AD1CB, DE52A924A53238B8D28FBCB7, C5FFCE1EB58E2815DCF524CE, 025F8EE46F69A9BF4CBFD7DA, 9663D48E2912B56BF0FA19E6, 0BC39B62A9D1287E2398B4D4, 7BBEF95E3E4586A6D58270EC, 77D2FD171DBFEA77B7BEC072, CCF3EA04E86596E1353B35F3, 57AC98C7FB525C312E55FEDB, 010E1BD344BB9D5C5AE2515E, F0AFC1D69E5756CB918FB8D4, 363F81D0DE93ACBA42549401, 675A61483347ED7181BC3691, 8E5B7239C70EAD82F8A8AA77, 13ED25D8DA22ABA749A48F79, CE05888C975C772C1D4CE038, 402711F692B05EDEA165BFF1, F2E9564D35BF847F6F1BC30C, 11A3BF36F98928E54C91E1CE, 78494AA0C0D3FD2A100ACBA8, 1666347E526040AF687FBD11, 6BC61771AA0309B4776F5EF1, 81F0DBE5175F8558263115A7, 60B3DEC1D3737D88C5BD717E, CD30E25338758A8BEB51BF9A, 37C057041A0EC38F2A6B1658, 164D49E894FAA3654E4858C0, D131D68AB204B15749E1690C, B26EA67BE05B822B76863A65, E47D92D7DDDE421B65DDB864, F6AA12EA12E403B1AABC696D, 63E02B466FBAA6408C82ADF5, D39F1E1A2FDE5714F5D1B8FF, A23A53FDA758A9D9FF2C35FC, 09D9B727C4A3EBC7DB7A3A64, E1ACE19CF3753A16579303A5, 8469E5AFD8C3A933014FCB77, 2B27BE469AB0E3EAC79F3C53, 1AA9572CD756241C900891F8, D31131A1AA5CCE7D1109D736, 6E080415E13699027BB18668, 22BC73624BA2B6B16E06050E, 03F30AFB4476F0065AD16061, 893ABCC9FF7055A3C7DEAD3E, D466670D280F6B34747876C1, 3BFBD7824450210325211B6B, E4038D4965FFB713C29D6D69, 5CC2719A350F70ACF84EAD01, 7AD9A5C325276BC4E6207A09, C3D0872D5C1AC5EED1149A7D, 44244E3037D80426551312ED, 8BDA4C3C77198FA5C801C3F6, F2437B81A9508CD137DB51BD, 23D004A3E0094B2F71DEE2C1, 2FC774DBD776936BA8417110, 68672F5F999EE47A9C33838D, 2944B54F4BAE67EAB2D9EE76, 5A27B9730D479A88BBF66BFF, CBACF15864D138D2C706E253, CD9DC17A81D125FF2F30B8AA, 4DA407B40EB70338EC23B8BC, D79198C40D4454604075323D, AD2A742DD286D406C9DF6438, C4C78252C782F613A662B38A, 257B4E6EDF5664C73072D16B, 6963FA98F96DA867635945D5, A8C5F66303601D1D1FA1F3FE, E62B091E9FF628BFC0A0742A, A7D8E67EB64C4260378E5072, 294255AEE7B9D72BEEF13620, 5EA08087123EE9A2AA5E175F, 377003051965DCC92BF9AC56, 2ACAD90EF4D3C018CAA8B267, 1386786C91CCEF9A9FD418A3, 5369CA81CE74334BAC255B5D, C18FFC04DF5FDBD9B0B249A7, 480684726F14CE792B408AE9, 4AF379080F49A650801AC332, BBE8FEB55CC49A5408583DD9, A5A17873106A11648C53531E, 909A9509CD26DED3D893C98E, 2698FDF1AD9172ADF40E2033, EA6BB846AC199477419E123E, EEF8CDF52C126B467BD3284E, C80E53D21128B3BC9C941700, 07FA5AC244207C12367F7F1D, FDE902DF7D24E3561AF63057, AFA58AF3522BF1EB5B6A0EF2, 4BBED13ADD1C79AFC5417A36, E42CB635BC94544305083535, 90636A005B778DAF3855B5AC, 7D8E5E6C5CA2E0A679358660, 90A770AB6A82CE4BE70265F2, 32829D6E42755C50969ADA00, 15BD5750D4C4DE6A451A0320, 7849619F3414EBEFE3FC1BC9, 8308B071C523D2D2F962F78B, 05ADF5354375BEAAF60A6216, B9C07C4AD140E98A032F0525, 877E493B22CA8B0834339614, 98CB0EBF95C6420E785A59E4, FA50FAB13840BE21870AC817, DC41B2F4F23DA18B0059EAC5, CEF37D20843C1485362BE9D9, 656B93377FA588BE5BE89C3D, 674A4C80A64D7CBA604FA257, 15206C317B46AD4E78E5C0E0, 63A245520E37BC98A237AFEE, 3FB0C3F74C72846B21F95D7B, 60F7F7B2780C5251045C64C0, D84BDFF402FB13C8BF57A606, B2D466682F5475480EE1DDC4, A61484E654D1C0BB2CE4EA3F, 369B1FBCFBED113BAE3670A2, 266520F767CC63D1C04F63CA, 9896DBA6158773FE66E20DCA, 9ADE5399D489B572ACE65238, F26E4AA3DA2C1754C2D537CE, 5EF014E41ED36B6704DB1EF0, 36524483A320F26259F856AC, 62E330275B881277732E53BC, 96A266D482651568A9A1495F, 700687211A7F8E3DFAE2C909, D7C8D875F5457FBF56898F8E, 40C2140A2F393CBC4CE5C143, 175D26644A01BBA0796FEB9D, 6BBA303EFBAB8F4EC5A909E9, 76DBF2E7808C5B728A8E01EF, B1331E648BA6127477A0722E, 312F5C06FC1035C37C48B4EB, 203625CFB75D4171242F55FE, AC9A6876A2428FFCD15269B2, 8B4BD6F6C6C8D038C9D29AC4, 1ABF6A335D4762E0AB3611EF, 4858041D15BAABF4522F68AA, C8F2502DACD64A86343FEBE1, 1EC3ECEA75F938C0E40AACCF, B2FF2A3A239E263D703C13FD, C3E984D4A112078D085D0303, BED00365F3B870C060BF05B1);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"1E0DDAF384B911BF23BC77ED" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "FilmSim";
+				"PRODUCT_MODULE_NAME" = "FilmSim";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.liyang.FilmSim";
+				"MARKETING_VERSION" = "1.0";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"INFOPLIST_FILE" = "FilmSim/Info.plist";
+				"CODE_SIGN_ENTITLEMENTS" = "FilmSim/FilmSim.entitlements";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "FilmSim";
+				"INFOPLIST_KEY_CFBundleName" = "FilmSim";
+				"INFOPLIST_KEY_LSApplicationCategoryType" = "public.app-category.photography";
+				"INFOPLIST_KEY_NSPhotoLibraryUsageDescription" = "选择照片、标注 RAW 格式并读取原片用于胶片显影和编辑。";
+				"INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription" = "将拍摄的原始照片和导出的成片保存到照片图库。";
+				"INFOPLIST_KEY_NSCameraUsageDescription" = "使用相机拍摄 RAW 原片，并在 FilmSim 中显影和编辑。";
+				"INFOPLIST_KEY_NSMotionUsageDescription" = "根据设备重力方向调整拍摄界面与照片预览布局。";
+				"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_UIFileSharingEnabled" = "YES";
+				"INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace" = "YES";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"SUPPORTS_MACCATALYST" = "NO";
+				"SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD" = "NO";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "APP icon";
+				"ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME" = "AccentColor";
+				"SWIFT_OBJC_BRIDGING_HEADER" = "FilmSim/Rendering/FilmSim-Bridging-Header.h";
+				"HEADER_SEARCH_PATHS" = ("$(inherited)", "$(SRCROOT)/engine/include", "$(SRCROOT)/engine/src", "$(SRCROOT)/engine/src/core", "$(SRCROOT)/engine/third_party/metal-cpp", "$(SRCROOT)/engine/third_party/libjpeg-turbo/config", "$(SRCROOT)/engine/third_party/libjpeg-turbo/src");
+				"OTHER_CPLUSPLUSFLAGS" = ("$(inherited)", "-fno-fast-math");
+				"OTHER_LDFLAGS" = ("$(inherited)", "\"$(DERIVED_FILE_DIR)/FilmSimJPEG/libjpeg.a\"");
+				"LD_RUNPATH_SEARCH_PATHS" = ("$(inherited)", "@executable_path/Frameworks");
+				"DEVELOPMENT_TEAM" = "W5C8AU7AB7";
+				"ENABLE_TESTABILITY" = "YES";
+			};
+		};
+		"1E9201EDF5155E637CD2FCF0" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 5E4F0483429FB340AB49D613;
+		};
+		"1EC3ECEA75F938C0E40AACCF" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 063254EFC0AAA9D8CC9CD8C1;
+		};
+		"1FE34C8D779B9BD49E40510D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Rendering/MobileFrameTypography.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"1FFA61BFDA5BA0B0C906B8DC" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobilePhotoGrid.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"203625CFB75D4171242F55FE" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 59463D6B9DC2067D65DD763A;
+		};
+		"215F49017B56561FF380BC16" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Storage/MobileCaptureStore.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"22BC73624BA2B6B16E06050E" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 8A7C31176A7231CD8209691D;
+		};
+		"2332E6548982823414263F61" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileFilmPickerPanel.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"23D004A3E0094B2F71DEE2C1" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 31B3273E833182D8311BB41C;
+		};
+		"245D6B6F88BC0E2A8AF9D3BB" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileAboutView.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"2464327E7EC6923F543B277E" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 2DBB32616073F700D24D959D;
+		};
+		"247BF104A9AD002C539DA531" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (877A6BA951A2EA0025A2ABE8, 959134B361DD7E21ADEA3164);
+			"defaultConfigurationIsVisible" = 0;
+			"defaultConfigurationName" = "Release";
+		};
+		"24E26E7D97121CC20DC35227" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Storage/MobileThumbnailStore.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"24FE1892D578890C96D4C699" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Storage/MobilePhotoLibrarySaver.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"257B4E6EDF5664C73072D16B" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = FEDDBC3922233E9C185FBCF4;
+		};
+		"266520F767CC63D1C04F63CA" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = AAE4B16B04866B87C7EDBC8F;
+		};
+		"2698FDF1AD9172ADF40E2033" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 4CA30E6749813BC0B70322CD;
+		};
+		"27F0CF2EAFFFC70DF11DB388" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 2DC74E39CA35BF88813D0D7C;
+		};
+		"294255AEE7B9D72BEEF13620" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 6D17ED9FA63616FACD6073E9;
+		};
+		"2944B54F4BAE67EAB2D9EE76" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 7D0FE3BAFF16DDD0228BB0AA;
+		};
+		"298C0503FAB6C1DF7FE71F5A" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = FEC24A375FA8EA9A986EBB30;
+		};
+		"2ACAD90EF4D3C018CAA8B267" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 4BFF5AE1094422C5B6A2804B;
+		};
+		"2B16474ABD8405E5185E62D9" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Rendering/MappedRaster.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"2B27BE469AB0E3EAC79F3C53" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = BE6BC7C3DC52F73300E9D471;
+		};
+		"2C05FBFB8CAC27D7A17D2334" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "file";
+			"path" = "FilmSim/Fonts/GreatVibes-Regular.ttf";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"2D02BC2D37422F503324302F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = AC2446436B7AE5A9EC884AD4;
+		};
+		"2D2A1FA3575AD0DE707E2261" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Camera/MobileCameraExperiment.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"2DBB32616073F700D24D959D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Diagnostics/CameraReviewExperiment.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"2DC74E39CA35BF88813D0D7C" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Camera/MobileCameraLiveHistogram.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"2F1CFB639643C575FB8BF9FF" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileSystemNavigation.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"2F7243C827A0AA41C0F4CCD1" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = EB39B728C5245B18A16FE690;
+		};
+		"2FC774DBD776936BA8417110" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 6099954E5D9AA9D0A5B0CDD8;
+		};
+		"310561CF19808C18C6E4238F" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Rendering/MobileFrameCompositor.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"312F5C06FC1035C37C48B4EB" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = A5EB6F924A590615AF0AA53D;
+		};
+		"31B3273E833182D8311BB41C" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Rendering/MobileMemoryPolicy.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"3224A6E0A7722B35269ADDE2" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 2C05FBFB8CAC27D7A17D2334;
+		};
+		"32829D6E42755C50969ADA00" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 91A1C104DB5DB4CD12293E41;
+		};
+		"32C570F625A217C4A2C6F502" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileFrameTextSheet.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"33644D16C3576424C3F1A127" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/pipeline/blur.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"33695312C7E2C8B5752268A3" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/core/print_lut.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"34E1E71ED1E2014A6022A067" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileSeal.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"353A829742B3FC5D96FF3EF7" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Export/StreamingJPEGWriter.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"3605409B7C28A53948A0D659" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/EditorPaneGeometry.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"363F81D0DE93ACBA42549401" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 9FC3011AC4715940D6014949;
+		};
+		"36524483A320F26259F856AC" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = BDD5B59DD9972792D4D7D2C8;
+		};
+		"369B1FBCFBED113BAE3670A2" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = E9EEEEAC99974F4334FDB61B;
+		};
+		"377003051965DCC92BF9AC56" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 07AF5F5DE7C0180C359100AB;
+		};
+		"37C057041A0EC38F2A6B1658" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 01B98BA5AB6F591469CB7CD2;
+		};
+		"37CBDD899792530CDF1790D9" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileHistogramView.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"3A26C08F5E04411CB58DB4B3" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobilePreviewViewport.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"3BFBD7824450210325211B6B" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 310561CF19808C18C6E4238F;
+		};
+		"3CFFFEE86BBEA90600047AFF" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/core/digital_intermediate.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"3F5C405B480A378E7C757617" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Rendering/MobileExportProgress.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"3FB0C3F74C72846B21F95D7B" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 640AD74715E978B6A7B3F9A9;
+		};
+		"3FF943F81D6E3A830F7E15C5" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "file";
+			"path" = "FilmSim/Fonts/Inter-Variable.ttf";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"402711F692B05EDEA165BFF1" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = DF1624EE46561BEF7EF64539;
+		};
+		"40C2140A2F393CBC4CE5C143" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = CAE11051CCB09AA0C99CA4DF;
+		};
+		"4100163771598AD7308816B2" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Camera/MobileCameraWhiteBalance.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"43197A809DFFFF385D4D4B9D" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 52632A979129CC0DCED54DDD;
+		};
+		"44244E3037D80426551312ED" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = FCEAE13FBA06F2E637670DBD;
+		};
+		"452AAB58DD1B2DAAA869E457" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileSplashView.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"4679B1B8479DBB4E59EA933C" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "UIKit.framework";
+			"path" = "System/Library/Frameworks/UIKit.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"4684B20C88EAF6890F7875C5" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Rendering/MobileHistogram.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"46E57D611DFB90A8BA820C4A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileFilmCatalog.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"47B008D534FB248D76173E01" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "CoreText.framework";
+			"path" = "System/Library/Frameworks/CoreText.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"480684726F14CE792B408AE9" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = DAE4A9411EB0EEF6A8B971D1;
+		};
+		"4858041D15BAABF4522F68AA" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 056ED41FF70F5964470F2D5F;
+		};
+		"49C457FFCCC1CE3DA5ECE2A4" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/core/blob.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"49FB1CD993FF46B940C55935" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 9D4B4D42614C3BC6A0646278;
+		};
+		"4ADD8AC989C1278B6415BDE4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = E1A19BDAC2DF1D2CEF32126D;
+		};
+		"4AF379080F49A650801AC332" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 1727F2217CD1D1F2682FBC92;
+		};
+		"4B0644E67DFF234DD87CF5F6" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/Phone/PhoneLayoutPresets.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"4BBED13ADD1C79AFC5417A36" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 63F4AB67BC342D3A31C9FE06;
+		};
+		"4BFF5AE1094422C5B6A2804B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/Duo/DuoLibraryToolbar.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"4CA30E6749813BC0B70322CD" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileCameraGuides.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"4CC56CEC9B0450C3768415C1" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 6CA733370A55C0F1D6C48C37;
+		};
+		"4D07B0839F6468C51E41F0CC" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "Photos.framework";
+			"path" = "System/Library/Frameworks/Photos.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"4DA407B40EB70338EC23B8BC" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = C4F5228C7CF48BF5D6025B4E;
+		};
+		"4E06245AF45E1B6D50145720" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 97C48E5A623622013F83C9F5;
+		};
+		"4E29C7A0E4BC9BC680E46EBC" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Diagnostics/LibraryDeletionExperiment.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"4F940DC710FEBC542CA79274" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileFilmIntroduction.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"50144105F9A47DE64243286D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileLicensesView.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"50A3AF99BD3B69A4A0B33FDB" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Camera/MobileCameraExposurePolicy.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"51BF118738742118FA18A7CF" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = F566C9E93D5FBF3871B74709;
+		};
+		"52632A979129CC0DCED54DDD" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "file";
+			"path" = "FilmSim/Fonts/NotoSerifSC-Variable.ttf";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"5369CA81CE74334BAC255B5D" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 659609F1EE8ED84E9CD3E0D5;
+		};
+		"54127CB314AB8274ED478F30" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 0BBEC23529BA6AFB2FBE306E;
+		};
+		"577AA402B5C4077FF0DFFC26" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 12A4B3D6AC4FAB9D19A11202;
+		};
+		"57AC98C7FB525C312E55FEDB" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = E744AF2A7291FF86F405E531;
+		};
+		"59463D6B9DC2067D65DD763A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/core/spectral.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"594FE06ACDEB983F05AD85CD" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 5FEBCC260467B37B86254A05;
+		};
+		"5A27B9730D479A88BBF66BFF" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = DB9C734B78780A7B2BAA559A;
+		};
+		"5A2C610CC138EA71DD334DA2" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Camera/MobileCameraLevel.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"5A5D25912FE7FEAE3551C455" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileFrameCatalog.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"5A69662107B19F5EDBFF8476" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/core/cam16.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"5AF4B73724A4DCDA7F3BB837" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/pipeline/scene_latitude.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"5B6488624B566AF474E718BC" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileCaptureSaveView.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"5CC255E6BA7532E6D15AD1CB" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = E5B0A1848DC3BFC61F951B7E;
+		};
+		"5CC2719A350F70ACF84EAD01" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = EA4BD74AAA07FD8BEE70417D;
+		};
+		"5E4F0483429FB340AB49D613" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "folder.iconcomposer.icon";
+			"path" = "APP icon.icon";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"5EA08087123EE9A2AA5E175F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 89EE9B86BC50BF10C3AF5202;
+		};
+		"5EF014E41ED36B6704DB1EF0" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = C03D25545680D2319A67FA22;
+		};
+		"5FEBCC260467B37B86254A05" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "QuartzCore.framework";
+			"path" = "System/Library/Frameworks/QuartzCore.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"6099954E5D9AA9D0A5B0CDD8" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.metal";
+			"path" = "FilmSim/Rendering/MobileOutput.metal";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"60B3DEC1D3737D88C5BD717E" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 87862D8128E77A903100418F;
+		};
+		"60F7F7B2780C5251045C64C0" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = C430300FD2FA5E19679686A3;
+		};
+		"62E330275B881277732E53BC" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 3CFFFEE86BBEA90600047AFF;
+		};
+		"633283807B2FEB8D93DCBD60" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileGeometry.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"63A245520E37BC98A237AFEE" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 8E062013E929771508C0F39F;
+		};
+		"63CDA19C8F6DD23275632A0B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "FilmSim/Rendering/FilmSim-Bridging-Header.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"63E02B466FBAA6408C82ADF5" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = DB29D6D9985A028ED10CAC4A;
+		};
+		"63F4AB67BC342D3A31C9FE06" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileFilmEdgePanel.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"640AD74715E978B6A7B3F9A9" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/PhotoEditorView.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"6496821846529D9A23ABA5FD" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Diagnostics/RawPipelineMemoryExperiment.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"6528E618238C60DCD9A1FF51" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Rendering/MobileSignatureImage.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"656B93377FA588BE5BE89C3D" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = DA2F579F596E1D1A8804D188;
+		};
+		"659609F1EE8ED84E9CD3E0D5" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/Duo/MobileOcclusionInsets.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"66A90F905A87BB891B1D4323" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "folder.assetcatalog";
+			"path" = "FilmSim/Assets.xcassets";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"674A4C80A64D7CBA604FA257" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 7DA1EA596196E1C08D0E1D62;
+		};
+		"675A61483347ED7181BC3691" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = C3C5507941609C85501A43D0;
+		};
+		"68672F5F999EE47A9C33838D" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 81D9BA5BF001C0F8AF3BF7F3;
+		};
+		"6963FA98F96DA867635945D5" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 24FE1892D578890C96D4C699;
+		};
+		"69CEA778F142E8ECF2C36833" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Camera/MobileCameraController.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"69D09EA1A3B2338489854700" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Export/ExportRaster.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"6A9470492A0560BD3A51C643" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileSignatureSheet.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"6BAC5032611CD3FA8DADB111" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 66A90F905A87BB891B1D4323;
+		};
+		"6BBA303EFBAB8F4EC5A909E9" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 33695312C7E2C8B5752268A3;
+		};
+		"6BC61771AA0309B4776F5EF1" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 6FCDBCE0CB3CFD26A65BF1B6;
+		};
+		"6C3EB1C364B9E9BD67FAD1C2" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Camera/MobileCameraZoom.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"6C456B7A68F1883888AF89B1" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileSceneLifecycle.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"6C4ADCF6D23B5920951ABAB5" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Diagnostics/ThumbnailExperiment.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"6CA733370A55C0F1D6C48C37" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "file";
+			"path" = "FilmSim/Fonts/ChongXiSmallSeal.otf";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"6D17ED9FA63616FACD6073E9" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/CropEditorView.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"6E080415E13699027BB18668" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 2B16474ABD8405E5185E62D9;
+		};
+		"6E206BF4A16CC067140F0164" = {
+			"isa" = "PBXGroup";
+			"name" = "C++ Metal Engine";
+			"children" = (49C457FFCCC1CE3DA5ECE2A4, 5A69662107B19F5EDBFF8476, C03D25545680D2319A67FA22, BDD5B59DD9972792D4D7D2C8, 3CFFFEE86BBEA90600047AFF, 74DB3C13057AAA9496D360B5, 12A537F63D4766268917F463, D5C830960E93C7410DB95A63, CAE11051CCB09AA0C99CA4DF, F83D0ECE5E6657D87A186A77, 33695312C7E2C8B5752268A3, 74E75D3D9048452A118257D0, D79094C6A1D63D855B984FEA, A5EB6F924A590615AF0AA53D, 59463D6B9DC2067D65DD763A, 803DCC0CFEA38942F84A31A7, 86A2D6913D86A89D4D21B65B, 33644D16C3576424C3F1A127, 056ED41FF70F5964470F2D5F, 16A8898B1CAF91CF6662B50F, 063254EFC0AAA9D8CC9CD8C1, 1526E39B5110CB39F7E136BE, D6207A4F35B1EB91EC659802, 5AF4B73724A4DCDA7F3BB837);
+			"sourceTree" = "<group>";
+		};
+		"6E838732D41EAD0705A8B4F5" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/iPad/IPadOrientationPolicyProbe.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"6FCDBCE0CB3CFD26A65BF1B6" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileExportEstimate.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"700687211A7F8E3DFAE2C909" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 12A537F63D4766268917F463;
+		};
+		"7095412E247D3A9D87379AE6" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/Duo/DuoPhotoGrid.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"74DB3C13057AAA9496D360B5" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/core/hanatos.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"74E75D3D9048452A118257D0" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/core/printing.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"751352D72B769E4ADC98DC89" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileCaptureReviewPreview.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"76903D8D605DB5EC800BAC24" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileCameraPreview.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"76DBF2E7808C5B728A8E01EF" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 74E75D3D9048452A118257D0;
+		};
+		"77D2FD171DBFEA77B7BEC072" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = DBF6950433577DF415D268B1;
+		};
+		"78494AA0C0D3FD2A100ACBA8" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 809D65DCB123A8FE3F319AD4;
+		};
+		"7849619F3414EBEFE3FC1BC9" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 1FFA61BFDA5BA0B0C906B8DC;
+		};
+		"7AC5BF3F13E9BD3A421AA847" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobilePhotoPicker.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"7AD9A5C325276BC4E6207A09" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 1FE34C8D779B9BD49E40510D;
+		};
+		"7BBEF95E3E4586A6D58270EC" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 6496821846529D9A23ABA5FD;
+		};
+		"7C174EC113992DB95C9ABB71" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileExportPage.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"7D0FE3BAFF16DDD0228BB0AA" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Rendering/MobileRenderer.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"7D6C719966B0E46CD816464D" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (1E0DDAF384B911BF23BC77ED, A1EFC270D4D6011185E1BD4D);
+			"defaultConfigurationIsVisible" = 0;
+			"defaultConfigurationName" = "Release";
+		};
+		"7D8E5E6C5CA2E0A679358660" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 37CBDD899792530CDF1790D9;
+		};
+		"7DA1EA596196E1C08D0E1D62" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/Phone/PhoneEditorPanes.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"7E666EEBADC4FB70B0A240A2" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Storage/MobileOriginalExport.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"8034DF235955E6AE26404D7A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Rendering/MobileColourTransform.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"803DCC0CFEA38942F84A31A7" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/gpu/metal_gpu.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"8046AC7377E466AA52541996" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Diagnostics/ExportMemoryMetrics.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"809D65DCB123A8FE3F319AD4" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileEdit.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"81D9BA5BF001C0F8AF3BF7F3" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Rendering/MobilePostProcessor.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"81DD24F055E4896853EC360C" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Storage/MobilePhotoPickerLibrary.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"81E9063E83403AAD56A6C7E7" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileCaptureSourceFormat.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"81F0DBE5175F8558263115A7" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = CAE8C1AD178B542D40A0EDA2;
+		};
+		"8308B071C523D2D2F962F78B" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 7AC5BF3F13E9BD3A421AA847;
+		};
+		"83117A9563C6344576AB6E95" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Export/StreamingTIFFWriter.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"8401B612CAEAB15B05B08098" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Diagnostics/CameraWorkflowExperiment.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"8469E5AFD8C3A933014FCB77" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 34E1E71ED1E2014A6022A067;
+		};
+		"85535D3724446DBCE771D25F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = B6796D8C31DE485F365AC49A;
+		};
+		"86A2D6913D86A89D4D21B65B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/gpu/metal_impl.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"877A6BA951A2EA0025A2ABE8" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				"CLANG_CXX_LANGUAGE_STANDARD" = "c++20";
+				"CLANG_CXX_LIBRARY" = "libc++";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CLANG_ENABLE_OBJC_ARC" = "YES";
+				"GCC_FAST_MATH" = "NO";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+				"SDKROOT" = "iphoneos";
+				"SWIFT_VERSION" = "5.0";
+				"SWIFT_STRICT_CONCURRENCY" = "targeted";
+				"SWIFT_DEFAULT_ACTOR_ISOLATION" = "nonisolated";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "NO";
+				"MTL_FAST_MATH" = "NO";
+				"GCC_OPTIMIZATION_LEVEL" = "0";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+				"ONLY_ACTIVE_ARCH" = "YES";
+			};
+		};
+		"877E493B22CA8B0834339614" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 6A9470492A0560BD3A51C643;
+		};
+		"87862D8128E77A903100418F" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileExportPageState.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"893ABCC9FF7055A3C7DEAD3E" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 8034DF235955E6AE26404D7A;
+		};
+		"89EE9B86BC50BF10C3AF5202" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/Duo/DuoEditorPanes.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"8A7C31176A7231CD8209691D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Rendering/MetalPhotoCanvas.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"8B4BD6F6C6C8D038C9D29AC4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 86A2D6913D86A89D4D21B65B;
+		};
+		"8BDA4C3C77198FA5C801C3F6" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 4684B20C88EAF6890F7875C5;
+		};
+		"8BE1A38BC5FD4BCA5CA61D49" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/ContentView.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"8E062013E929771508C0F39F" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/Phone/PhoneOrientationPolicyProbe.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"8E5B7239C70EAD82F8A8AA77" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 353A829742B3FC5D96FF3EF7;
+		};
+		"8F21AA3674650A294D8370C4" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Camera/MobileCameraBackend.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"8F986BF5ABB2FD789522CBAE" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = D1A7E90B01748CD1F00559D9;
+		};
+		"9046D7B63567BAF1C4D6E2BE" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Rendering/MobileGPUSubmissionGate.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"90636A005B778DAF3855B5AC" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 32C570F625A217C4A2C6F502;
+		};
+		"909A9509CD26DED3D893C98E" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 94F4B0143B13B9A8A6EEA93B;
+		};
+		"90A770AB6A82CE4BE70265F2" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = AAB4DD2B006A784973279A81;
+		};
+		"91A1C104DB5DB4CD12293E41" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileLayoutPolicies.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"92B1FED2DBA6139B05776B6B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "Accelerate.framework";
+			"path" = "System/Library/Frameworks/Accelerate.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"9388DA5EBE1DF21E6A2D2866" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 47B008D534FB248D76173E01;
+		};
+		"94F4B0143B13B9A8A6EEA93B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileAdjustmentSlider.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"959134B361DD7E21ADEA3164" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				"CLANG_CXX_LANGUAGE_STANDARD" = "c++20";
+				"CLANG_CXX_LIBRARY" = "libc++";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CLANG_ENABLE_OBJC_ARC" = "YES";
+				"GCC_FAST_MATH" = "NO";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+				"SDKROOT" = "iphoneos";
+				"SWIFT_VERSION" = "5.0";
+				"SWIFT_STRICT_CONCURRENCY" = "targeted";
+				"SWIFT_DEFAULT_ACTOR_ISOLATION" = "nonisolated";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "NO";
+				"MTL_FAST_MATH" = "NO";
+				"GCC_OPTIMIZATION_LEVEL" = "2";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "";
+				"ONLY_ACTIVE_ARCH" = "NO";
+			};
+		};
+		"9632EACA0030B3CAA7CF3BED" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/FilmSimApp.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"9663D48E2912B56BF0FA19E6" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = BCD60344F7A3C5F81045BDEB;
+		};
+		"96A266D482651568A9A1495F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 74DB3C13057AAA9496D360B5;
+		};
+		"971FB04777B8A5AB35648E24" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"path" = "FilmSim/Info.plist";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"97AA43F680D22543FE1FB504" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = B27A054CF1FA8442C7E3B713;
+		};
+		"97C48E5A623622013F83C9F5" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Diagnostics/EditorExperiment.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"9896DBA6158773FE66E20DCA" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 6E838732D41EAD0705A8B4F5;
+		};
+		"98CB0EBF95C6420E785A59E4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 452AAB58DD1B2DAAA869E457;
+		};
+		"98D87890EDCF69BE22E482CD" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Diagnostics/ExportExperiment.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"98F54143AB4E86B28C3AFEE0" = {
+			"isa" = "PBXProject";
+			"attributes" = {
+				"LastUpgradeCheck" = "2700";
+				"BuildIndependentTargetsInParallel" = "YES";
+			};
+			"buildConfigurationList" = 247BF104A9AD002C539DA531;
+			"compatibilityVersion" = "Xcode 14.0";
+			"developmentRegion" = "zh-Hans";
+			"hasScannedForEncodings" = 0;
+			"knownRegions" = ("en", "zh-Hans", "Base");
+			"mainGroup" = ADCF10F76EBF2A74473E9DC4;
+			"productRefGroup" = 00C45FD35CB0F9C5F764F070;
+			"projectDirPath" = "";
+			"projectRoot" = "";
+			"targets" = (B63EA647309C1ED800671BB1);
+		};
+		"9A0AF1F1F653B5317C6EC219" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 8401B612CAEAB15B05B08098;
+		};
+		"9ADE5399D489B572ACE65238" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 49C457FFCCC1CE3DA5ECE2A4;
+		};
+		"9B76603062C22175831AD5A4" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "file";
+			"path" = "FilmSim/Fonts/LXGWWenKai-Regular.ttf";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"9D1CB9BA643D255F28A9C141" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Diagnostics/RawMatrixExperiment.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"9D4B4D42614C3BC6A0646278" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "file";
+			"path" = "FilmSim/Fonts/Gelasio-Italic-Variable.ttf";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"9E43D43BB4EB8A8014EC85DF" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.metal";
+			"path" = "FilmSim/Rendering/MobileCanvas.metal";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"9E5B122F50B1A8A4F257A85F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 3FF943F81D6E3A830F7E15C5;
+		};
+		"9FC3011AC4715940D6014949" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "FilmSim/Export/FilmSimJPEG.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"A1EFC270D4D6011185E1BD4D" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "FilmSim";
+				"PRODUCT_MODULE_NAME" = "FilmSim";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.liyang.FilmSim";
+				"MARKETING_VERSION" = "1.0";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"INFOPLIST_FILE" = "FilmSim/Info.plist";
+				"CODE_SIGN_ENTITLEMENTS" = "FilmSim/FilmSim.entitlements";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "FilmSim";
+				"INFOPLIST_KEY_CFBundleName" = "FilmSim";
+				"INFOPLIST_KEY_LSApplicationCategoryType" = "public.app-category.photography";
+				"INFOPLIST_KEY_NSPhotoLibraryUsageDescription" = "选择照片、标注 RAW 格式并读取原片用于胶片显影和编辑。";
+				"INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription" = "将拍摄的原始照片和导出的成片保存到照片图库。";
+				"INFOPLIST_KEY_NSCameraUsageDescription" = "使用相机拍摄 RAW 原片，并在 FilmSim 中显影和编辑。";
+				"INFOPLIST_KEY_NSMotionUsageDescription" = "根据设备重力方向调整拍摄界面与照片预览布局。";
+				"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_UIFileSharingEnabled" = "YES";
+				"INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace" = "YES";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"SUPPORTS_MACCATALYST" = "NO";
+				"SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD" = "NO";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "APP icon";
+				"ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME" = "AccentColor";
+				"SWIFT_OBJC_BRIDGING_HEADER" = "FilmSim/Rendering/FilmSim-Bridging-Header.h";
+				"HEADER_SEARCH_PATHS" = ("$(inherited)", "$(SRCROOT)/engine/include", "$(SRCROOT)/engine/src", "$(SRCROOT)/engine/src/core", "$(SRCROOT)/engine/third_party/metal-cpp", "$(SRCROOT)/engine/third_party/libjpeg-turbo/config", "$(SRCROOT)/engine/third_party/libjpeg-turbo/src");
+				"OTHER_CPLUSPLUSFLAGS" = ("$(inherited)", "-fno-fast-math");
+				"OTHER_LDFLAGS" = ("$(inherited)", "\"$(DERIVED_FILE_DIR)/FilmSimJPEG/libjpeg.a\"");
+				"LD_RUNPATH_SEARCH_PATHS" = ("$(inherited)", "@executable_path/Frameworks");
+				"DEVELOPMENT_TEAM" = "W5C8AU7AB7";
+				"ENABLE_TESTABILITY" = "NO";
+			};
+		};
+		"A23A53FDA758A9D9FF2C35FC" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 633283807B2FEB8D93DCBD60;
+		};
+		"A2610EC1DFC53EA8AE395D08" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 8F21AA3674650A294D8370C4;
+		};
+		"A2DF2E89D078FEEA5B5F6B81" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 8046AC7377E466AA52541996;
+		};
+		"A4B37B3475F6CBB42219A19C" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 5A2C610CC138EA71DD334DA2;
+		};
+		"A4BA7F7B9BA3C43B9B59A3EF" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileRootView.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"A5A17873106A11648C53531E" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 245D6B6F88BC0E2A8AF9D3BB;
+		};
+		"A5EB6F924A590615AF0AA53D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/core/setup_cache.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"A61484E654D1C0BB2CE4EA3F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = F15DD8B1AFFC0ECAE4EED86C;
+		};
+		"A71F256CDAEEA95DD11E3D24" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileExportPreferences.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"A7D8E67EB64C4260378E5072" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 24E26E7D97121CC20DC35227;
+		};
+		"A8C5F66303601D1D1FA1F3FE" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 81DD24F055E4896853EC360C;
+		};
+		"AAB4DD2B006A784973279A81" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileLayoutFamily.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"AAE4B16B04866B87C7EDBC8F" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/iPad/IPadLayoutPresets.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"AC2446436B7AE5A9EC884AD4" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "CoreImage.framework";
+			"path" = "System/Library/Frameworks/CoreImage.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"AC9A6876A2428FFCD15269B2" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 803DCC0CFEA38942F84A31A7;
+		};
+		"AD2A742DD286D406C9DF6438" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 139BBB663644C6BD0A5730FA;
+		};
+		"ADCF10F76EBF2A74473E9DC4" = {
+			"isa" = "PBXGroup";
+			"children" = (CF8D0BD4B75E8C2C174692A5, 6E206BF4A16CC067140F0164, ED2F3B048716C9DC7573911C, 00C45FD35CB0F9C5F764F070);
+			"sourceTree" = "<group>";
+		};
+		"AEE6CADA0AFEF2C904A6EBA7" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/PhotoThumbnail.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"AFA58AF3522BF1EB5B6A0EF2" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 7C174EC113992DB95C9ABB71;
+		};
+		"AFDE05E98A76D642BB72110D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileTheme.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"B1331E648BA6127477A0722E" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = D79094C6A1D63D855B984FEA;
+		};
+		"B26EA67BE05B822B76863A65" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 5A5D25912FE7FEAE3551C455;
+		};
+		"B27A054CF1FA8442C7E3B713" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Diagnostics/CameraControlsExperiment.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"B2D466682F5475480EE1DDC4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = D1F8A62A5CF4BC3C44DB4374;
+		};
+		"B2E6F251062E819D297CF215" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobilePictureFramePanel.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"B2FF2A3A239E263D703C13FD" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 1526E39B5110CB39F7E136BE;
+		};
+		"B3EC263E299DCBFAAF5F4F3A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Export/ExportWriter.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"B4748803DA5757E4F8416B41" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 98D87890EDCF69BE22E482CD;
+		};
+		"B4D1BE6BC232E44C374FECCE" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileFrameLayout.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"B63EA647309C1ED800671BB1" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = 7D6C719966B0E46CD816464D;
+			"buildPhases" = (138E0AEE4DEF76EE4CF7F508, 1CDF2F71A52B082132B04DFF, CF5BDB0BEAFE176F9629192A, C02F1309AF4906C92F1EAD44);
+			"buildRules" = ();
+			"dependencies" = ();
+			"name" = "FilmSim";
+			"productName" = "FilmSim";
+			"productReference" = B6CDB6E5D160E013280D3C68;
+			"productType" = "com.apple.product-type.application";
+		};
+		"B6796D8C31DE485F365AC49A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "Metal.framework";
+			"path" = "System/Library/Frameworks/Metal.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"B6CDB6E5D160E013280D3C68" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.application";
+			"includeInIndex" = 0;
+			"path" = "FilmSim.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"B9C07C4AD140E98A032F0525" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = A4BA7F7B9BA3C43B9B59A3EF;
+		};
+		"BAB586AFDE0C64B93F18C993" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = FB95B506FAA940469C15D964;
+		};
+		"BBE8FEB55CC49A5408583DD9" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = FFD3E43C4F09F8F28BC8F0C9;
+		};
+		"BBF39BE28862CE6E3F7DFD61" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 92B1FED2DBA6139B05776B6B;
+		};
+		"BCD60344F7A3C5F81045BDEB" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Diagnostics/PhotoImportExperiment.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"BD2F9F03255393DBCEBEAA5C" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Camera/MobileCapturePreferences.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"BDD5B59DD9972792D4D7D2C8" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/core/curves.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"BE6BC7C3DC52F73300E9D471" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileSession+Frame.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"BED00365F3B870C060BF05B1" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 5AF4B73724A4DCDA7F3BB837;
+		};
+		"C02F1309AF4906C92F1EAD44" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (6BAC5032611CD3FA8DADB111, 1E9201EDF5155E637CD2FCF0, D87270184E11CE22CB981829, D502F19AFB4D8CA743297E95, 49FB1CD993FF46B940C55935, 298C0503FAB6C1DF7FE71F5A, 3224A6E0A7722B35269ADDE2, 9E5B122F50B1A8A4F257A85F, 51BF118738742118FA18A7CF, FD1A9567775B39618A0D1F33, C1869A2648B385C87079DDA9, 43197A809DFFFF385D4D4B9D, 4CC56CEC9B0450C3768415C1);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"C03D25545680D2319A67FA22" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/core/colour.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"C098C21FBE6D592AC5E723AB" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "Foundation.framework";
+			"path" = "System/Library/Frameworks/Foundation.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"C1869A2648B385C87079DDA9" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 9B76603062C22175831AD5A4;
+		};
+		"C18FFC04DF5FDBD9B0B249A7" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 3605409B7C28A53948A0D659;
+		};
+		"C3C5507941609C85501A43D0" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Export/RawRasterProvider.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"C3D0872D5C1AC5EED1149A7D" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 9046D7B63567BAF1C4D6E2BE;
+		};
+		"C3E984D4A112078D085D0303" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = D6207A4F35B1EB91EC659802;
+		};
+		"C430300FD2FA5E19679686A3" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/PhotoLibraryView.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"C4C78252C782F613A662B38A" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 7E666EEBADC4FB70B0A240A2;
+		};
+		"C4F5228C7CF48BF5D6025B4E" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Storage/MobileEditorSnapshotStore.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"C5FFCE1EB58E2815DCF524CE" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = D79B73BD05FA3B6E305A1F85;
+		};
+		"C80E53D21128B3BC9C941700" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = EAC1B8AD5013BB0CC2B74FA3;
+		};
+		"C8F2502DACD64A86343FEBE1" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 16A8898B1CAF91CF6662B50F;
+		};
+		"C950EBC2E3F88EF46D3B13CB" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "MetalKit.framework";
+			"path" = "System/Library/Frameworks/MetalKit.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"CAE11051CCB09AA0C99CA4DF" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/core/numeric.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"CAE8C1AD178B542D40A0EDA2" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileExportFallback.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"CBACF15864D138D2C706E253" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 6528E618238C60DCD9A1FF51;
+		};
+		"CCD87DA087B2C54D96C4B8EF" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Rendering/MobileFrameFontRegistry.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"CCF3EA04E86596E1353B35F3" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 6C4ADCF6D23B5920951ABAB5;
+		};
+		"CD30E25338758A8BEB51BF9A" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = A71F256CDAEEA95DD11E3D24;
+		};
+		"CD9DC17A81D125FF2F30B8AA" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 215F49017B56561FF380BC16;
+		};
+		"CE05888C975C772C1D4CE038" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 9632EACA0030B3CAA7CF3BED;
+		};
+		"CEF37D20843C1485362BE9D9" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = AFDE05E98A76D642BB72110D;
+		};
+		"CF5BDB0BEAFE176F9629192A" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (F5E61EEB5B0417700E7675B4, 0B5AE66A61874B2668A4ED4C, 577AA402B5C4077FF0DFFC26, 85535D3724446DBCE771D25F, DC8BAED544F15B307DAA7923, 594FE06ACDEB983F05AD85CD, 2D02BC2D37422F503324302F, BAB586AFDE0C64B93F18C993, 9388DA5EBE1DF21E6A2D2866, BBF39BE28862CE6E3F7DFD61, 2F7243C827A0AA41C0F4CCD1, 162B4193759F69408CEE8D09, E38F7737DDC48D7DEA0BE5B1, 8F986BF5ABB2FD789522CBAE, F9DDEF81351E7C800B35339F, F31D786AF4249B7749A8942E);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"CF8D0BD4B75E8C2C174692A5" = {
+			"isa" = "PBXGroup";
+			"name" = "App";
+			"children" = (8F21AA3674650A294D8370C4, 69CEA778F142E8ECF2C36833, 2D2A1FA3575AD0DE707E2261, 50A3AF99BD3B69A4A0B33FDB, 5A2C610CC138EA71DD334DA2, 2DC74E39CA35BF88813D0D7C, 0BBEC23529BA6AFB2FBE306E, 4100163771598AD7308816B2, 6C3EB1C364B9E9BD67FAD1C2, BD2F9F03255393DBCEBEAA5C, 8BE1A38BC5FD4BCA5CA61D49, B27A054CF1FA8442C7E3B713, 2DBB32616073F700D24D959D, 8401B612CAEAB15B05B08098, E1A19BDAC2DF1D2CEF32126D, 97C48E5A623622013F83C9F5, 98D87890EDCF69BE22E482CD, 8046AC7377E466AA52541996, E5B0A1848DC3BFC61F951B7E, 4E29C7A0E4BC9BC680E46EBC, D79B73BD05FA3B6E305A1F85, 1BF784004FACC88631DD0FC0, BCD60344F7A3C5F81045BDEB, 9D1CB9BA643D255F28A9C141, 6496821846529D9A23ABA5FD, DBF6950433577DF415D268B1, 6C4ADCF6D23B5920951ABAB5, E744AF2A7291FF86F405E531, 69D09EA1A3B2338489854700, B3EC263E299DCBFAAF5F4F3A, 9FC3011AC4715940D6014949, C3C5507941609C85501A43D0, 353A829742B3FC5D96FF3EF7, 83117A9563C6344576AB6E95, 9632EACA0030B3CAA7CF3BED, DF1624EE46561BEF7EF64539, 08F414BBFD058566536D7CD4, 81E9063E83403AAD56A6C7E7, 809D65DCB123A8FE3F319AD4, D70A49E0FD63DC5823E04903, 6FCDBCE0CB3CFD26A65BF1B6, CAE8C1AD178B542D40A0EDA2, 87862D8128E77A903100418F, A71F256CDAEEA95DD11E3D24, 01B98BA5AB6F591469CB7CD2, 46E57D611DFB90A8BA820C4A, 4F940DC710FEBC542CA79274, 5A5D25912FE7FEAE3551C455, 116780889F47CAE1F65D222E, B4D1BE6BC232E44C374FECCE, DB29D6D9985A028ED10CAC4A, 17E48B143DB159289E63AD1B, 633283807B2FEB8D93DCBD60, 3A26C08F5E04411CB58DB4B3, 6C456B7A68F1883888AF89B1, 34E1E71ED1E2014A6022A067, BE6BC7C3DC52F73300E9D471, 11B84EAD64B995394AB20730, 081A9DD99E2F0664D670D04E, 2B16474ABD8405E5185E62D9, 8A7C31176A7231CD8209691D, 9E43D43BB4EB8A8014EC85DF, 8034DF235955E6AE26404D7A, 3F5C405B480A378E7C757617, 310561CF19808C18C6E4238F, CCD87DA087B2C54D96C4B8EF, EA4BD74AAA07FD8BEE70417D, 1FE34C8D779B9BD49E40510D, 9046D7B63567BAF1C4D6E2BE, FCEAE13FBA06F2E637670DBD, 4684B20C88EAF6890F7875C5, D14B28A1380965C346B4C52D, 31B3273E833182D8311BB41C, 6099954E5D9AA9D0A5B0CDD8, 81D9BA5BF001C0F8AF3BF7F3, 7D0FE3BAFF16DDD0228BB0AA, DB9C734B78780A7B2BAA559A, 6528E618238C60DCD9A1FF51, 215F49017B56561FF380BC16, C4F5228C7CF48BF5D6025B4E, E3F73988022DFDFAB368A266, 139BBB663644C6BD0A5730FA, 7E666EEBADC4FB70B0A240A2, FEDDBC3922233E9C185FBCF4, 24FE1892D578890C96D4C699, 81DD24F055E4896853EC360C, 102CBD12BBCDD692B359C902, 24E26E7D97121CC20DC35227, 6D17ED9FA63616FACD6073E9, 89EE9B86BC50BF10C3AF5202, 07AF5F5DE7C0180C359100AB, 4BFF5AE1094422C5B6A2804B, 7095412E247D3A9D87379AE6, 659609F1EE8ED84E9CD3E0D5, 3605409B7C28A53948A0D659, DAE4A9411EB0EEF6A8B971D1, 1727F2217CD1D1F2682FBC92, FFD3E43C4F09F8F28BC8F0C9, 245D6B6F88BC0E2A8AF9D3BB, 94F4B0143B13B9A8A6EEA93B, 4CA30E6749813BC0B70322CD, 1950BBA5E5ECF3C18D95E0AA, 76903D8D605DB5EC800BAC24, EAC1B8AD5013BB0CC2B74FA3, 751352D72B769E4ADC98DC89, 5B6488624B566AF474E718BC, 7C174EC113992DB95C9ABB71, 63F4AB67BC342D3A31C9FE06, 2332E6548982823414263F61, 32C570F625A217C4A2C6F502, 37CBDD899792530CDF1790D9, AAB4DD2B006A784973279A81, 91A1C104DB5DB4CD12293E41, 50144105F9A47DE64243286D, 1FFA61BFDA5BA0B0C906B8DC, 7AC5BF3F13E9BD3A421AA847, B2E6F251062E819D297CF215, A4BA7F7B9BA3C43B9B59A3EF, 6A9470492A0560BD3A51C643, 452AAB58DD1B2DAAA869E457, 2F1CFB639643C575FB8BF9FF, D29E1E4ED9DC34B656FC6D48, AFDE05E98A76D642BB72110D, DA2F579F596E1D1A8804D188, 7DA1EA596196E1C08D0E1D62, 4B0644E67DFF234DD87CF5F6, 8E062013E929771508C0F39F, 640AD74715E978B6A7B3F9A9, C430300FD2FA5E19679686A3, AEE6CADA0AFEF2C904A6EBA7, D1F8A62A5CF4BC3C44DB4374, F15DD8B1AFFC0ECAE4EED86C, E9EEEEAC99974F4334FDB61B, AAE4B16B04866B87C7EDBC8F, 6E838732D41EAD0705A8B4F5, 63CDA19C8F6DD23275632A0B, 971FB04777B8A5AB35648E24, 0583A9F1976329391DB23503, 66A90F905A87BB891B1D4323, 5E4F0483429FB340AB49D613, E6A031B0F5DF84E125CFFD13, 9D4B4D42614C3BC6A0646278, FEC24A375FA8EA9A986EBB30, 2C05FBFB8CAC27D7A17D2334, 3FF943F81D6E3A830F7E15C5, F566C9E93D5FBF3871B74709, F36FFEF212A98DA57EA4D004, 9B76603062C22175831AD5A4, 52632A979129CC0DCED54DDD, 6CA733370A55C0F1D6C48C37);
+			"sourceTree" = "<group>";
+		};
+		"D131D68AB204B15749E1690C" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 4F940DC710FEBC542CA79274;
+		};
+		"D14B28A1380965C346B4C52D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Rendering/MobileImageDecoder.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"D1A7E90B01748CD1F00559D9" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "UniformTypeIdentifiers.framework";
+			"path" = "System/Library/Frameworks/UniformTypeIdentifiers.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"D1F8A62A5CF4BC3C44DB4374" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/SystemShareSheet.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"D29E1E4ED9DC34B656FC6D48" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileSystemPhotoPicker.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"D31131A1AA5CCE7D1109D736" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 081A9DD99E2F0664D670D04E;
+		};
+		"D39F1E1A2FDE5714F5D1B8FF" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 17E48B143DB159289E63AD1B;
+		};
+		"D3F58E22970BDB6D2FF3B221" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 50A3AF99BD3B69A4A0B33FDB;
+		};
+		"D466670D280F6B34747876C1" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 3F5C405B480A378E7C757617;
+		};
+		"D502F19AFB4D8CA743297E95" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = E6A031B0F5DF84E125CFFD13;
+		};
+		"D5C830960E93C7410DB95A63" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/core/latitude_fit.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"D6207A4F35B1EB91EC659802" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/pipeline/pipeline.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"D70A49E0FD63DC5823E04903" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileExportBatchState.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"D79094C6A1D63D855B984FEA" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/core/profile.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"D79198C40D4454604075323D" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = E3F73988022DFDFAB368A266;
+		};
+		"D79B73BD05FA3B6E305A1F85" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Diagnostics/LibraryOrderingExperiment.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"D7C8D875F5457FBF56898F8E" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = D5C830960E93C7410DB95A63;
+		};
+		"D84BDFF402FB13C8BF57A606" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = AEE6CADA0AFEF2C904A6EBA7;
+		};
+		"D87270184E11CE22CB981829" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 0583A9F1976329391DB23503;
+		};
+		"DA2F579F596E1D1A8804D188" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileToneCurveEditor.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"DAE4A9411EB0EEF6A8B971D1" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/EditorPhotoPager.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"DB29D6D9985A028ED10CAC4A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/MobileFrameSettings.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"DB9C734B78780A7B2BAA559A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Rendering/MobileSealRenderer.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"DBF6950433577DF415D268B1" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Diagnostics/SessionExportExperiment.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"DC41B2F4F23DA18B0059EAC5" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = D29E1E4ED9DC34B656FC6D48;
+		};
+		"DC8BAED544F15B307DAA7923" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = C950EBC2E3F88EF46D3B13CB;
+		};
+		"DE52A924A53238B8D28FBCB7" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 4E29C7A0E4BC9BC680E46EBC;
+		};
+		"DF1624EE46561BEF7EF64539" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Model/CropDraft.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"E1A19BDAC2DF1D2CEF32126D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Diagnostics/DuoCameraSimulation.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"E1ACE19CF3753A16579303A5" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 6C456B7A68F1883888AF89B1;
+		};
+		"E38F7737DDC48D7DEA0BE5B1" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = E555278F5D4FD6CD0C15AEBA;
+		};
+		"E3F73988022DFDFAB368A266" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Storage/MobileLibrary.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"E4038D4965FFB713C29D6D69" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = CCD87DA087B2C54D96C4B8EF;
+		};
+		"E42CB635BC94544305083535" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 2332E6548982823414263F61;
+		};
+		"E47D92D7DDDE421B65DDB864" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 116780889F47CAE1F65D222E;
+		};
+		"E555278F5D4FD6CD0C15AEBA" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "PhotosUI.framework";
+			"path" = "System/Library/Frameworks/PhotosUI.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"E5B0A1848DC3BFC61F951B7E" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Diagnostics/FrameExperiment.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"E62B091E9FF628BFC0A0742A" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 102CBD12BBCDD692B359C902;
+		};
+		"E6A031B0F5DF84E125CFFD13" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "file";
+			"path" = "FilmSim/Fonts/EBAS-Shuowen.ttf";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"E744AF2A7291FF86F405E531" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Export/AtomicExportFile.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"E9EEEEAC99974F4334FDB61B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/iPad/IPadEditorPanes.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"EA4BD74AAA07FD8BEE70417D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Rendering/MobileFramePlanBuilder.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"EA6BB846AC199477419E123E" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 1950BBA5E5ECF3C18D95E0AA;
+		};
+		"EAC1B8AD5013BB0CC2B74FA3" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/MobileCameraView.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"EB39B728C5245B18A16FE690" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "ImageIO.framework";
+			"path" = "System/Library/Frameworks/ImageIO.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"ED2F3B048716C9DC7573911C" = {
+			"isa" = "PBXGroup";
+			"name" = "Frameworks";
+			"children" = (C098C21FBE6D592AC5E723AB, 4679B1B8479DBB4E59EA933C, 12A4B3D6AC4FAB9D19A11202, B6796D8C31DE485F365AC49A, C950EBC2E3F88EF46D3B13CB, 5FEBCC260467B37B86254A05, AC2446436B7AE5A9EC884AD4, FB95B506FAA940469C15D964, 47B008D534FB248D76173E01, 92B1FED2DBA6139B05776B6B, EB39B728C5245B18A16FE690, 4D07B0839F6468C51E41F0CC, E555278F5D4FD6CD0C15AEBA, D1A7E90B01748CD1F00559D9, EDEF6E74797027D2A92ADE24, 12058902EB69ED9943A98A48);
+			"sourceTree" = "<group>";
+		};
+		"EDEF6E74797027D2A92ADE24" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "AVFoundation.framework";
+			"path" = "System/Library/Frameworks/AVFoundation.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"EEF8CDF52C126B467BD3284E" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 76903D8D605DB5EC800BAC24;
+		};
+		"F0AFC1D69E5756CB918FB8D4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = B3EC263E299DCBFAAF5F4F3A;
+		};
+		"F15DD8B1AFFC0ECAE4EED86C" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/WorkflowSheets.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"F1DABE0797BEAD1912DE119E" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 6C3EB1C364B9E9BD67FAD1C2;
+		};
+		"F2437B81A9508CD137DB51BD" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = D14B28A1380965C346B4C52D;
+		};
+		"F26E4AA3DA2C1754C2D537CE" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 5A69662107B19F5EDBFF8476;
+		};
+		"F2E9564D35BF847F6F1BC30C" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 08F414BBFD058566536D7CD4;
+		};
+		"F31D786AF4249B7749A8942E" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 12058902EB69ED9943A98A48;
+		};
+		"F36FFEF212A98DA57EA4D004" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "file";
+			"path" = "FilmSim/Fonts/KaiyuanSmallSealCompat-Regular.ttf";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"F566C9E93D5FBF3871B74709" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "file";
+			"path" = "FilmSim/Fonts/JetBrainsMono-Variable.ttf";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"F5E61EEB5B0417700E7675B4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = C098C21FBE6D592AC5E723AB;
+		};
+		"F6AA12EA12E403B1AABC696D" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = B4D1BE6BC232E44C374FECCE;
+		};
+		"F83D0ECE5E6657D87A186A77" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "engine/src/core/params.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"F9DDEF81351E7C800B35339F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = EDEF6E74797027D2A92ADE24;
+		};
+		"FA50FAB13840BE21870AC817" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 2F1CFB639643C575FB8BF9FF;
+		};
+		"FA5B089155B6975C1D27B0D3" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 2D2A1FA3575AD0DE707E2261;
+		};
+		"FB95B506FAA940469C15D964" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "CoreGraphics.framework";
+			"path" = "System/Library/Frameworks/CoreGraphics.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"FCEAE13FBA06F2E637670DBD" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.metal";
+			"path" = "FilmSim/Rendering/MobileHistogram.metal";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"FD1A9567775B39618A0D1F33" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = F36FFEF212A98DA57EA4D004;
+		};
+		"FDE902DF7D24E3561AF63057" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = 5B6488624B566AF474E718BC;
+		};
+		"FEC24A375FA8EA9A986EBB30" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "file";
+			"path" = "FilmSim/Fonts/Gelasio-Variable.ttf";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"FEDDBC3922233E9C185FBCF4" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Storage/MobilePhotoAssetImporter.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"FFD3E43C4F09F8F28BC8F0C9" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilmSim/Views/ImportControls.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+	};
+	"rootObject" = 98F54143AB4E86B28C3AFEE0;
+}
